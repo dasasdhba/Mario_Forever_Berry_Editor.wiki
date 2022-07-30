@@ -1,1 +1,1 @@
-Welcome to the Mario_Forever_Berry_Editor wiki!
+这里是 Mario Forever Berry Editor 的简要说明文档（目前仍在施工中）
